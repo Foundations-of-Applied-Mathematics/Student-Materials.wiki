@@ -8,6 +8,8 @@ data_visualization.ipynb        # The file is here, so start Jupyter.
 $ jupyter notebook
 ```
 
+Below the labs are listed by volume (in the order given by each table of contents), then alphabetically by lab folder.
+
 ## Labs by Volume
 
 [Python Essentials](https://github.com/Foundations-of-Applied-Mathematics/Labs/raw/master/docs/PythonEssentials.pdf)
